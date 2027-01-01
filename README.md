@@ -1,5 +1,8 @@
 # 🌱 Plant Monitor for Home Assistant
 
+Addition to original repo from Olen:
+New plant device properties: Pump, plant pot volume.
+
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/v/release/Olen/homeassistant-plant?style=for-the-badge)](https://github.com/Olen/homeassistant-plant/releases)
 
